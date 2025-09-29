@@ -1,6 +1,7 @@
 La arquitectura de software es el diseño estructural de un sistema, que define sus componentes, las relaciones entre ellos y las reglas que guían su diseño y evolución. Hace referencia a las estructuras de un sistema, compuestas de elementos con propiedades visibles de forma externa y las relaciones que existen entre ellos. En otras palabras, se refiere a la estructura que debe tener un software, las partes que se van a construir y la forma en que vamos a unirlas y combinarlas para poder trabajar con ellas.
 ****
 **Algunos tipos de arquitecturas de software son:**
+
 La arquitectura orientada a servicios (SOA Service Oriented Architecture) es un estilo de arquitectura de TI que como su nombre lo dice, se apoya en la orientación a servicios. La orientación a servicios es una forma de pensar en servicios, su construcción y sus resultados. Un servicio es una representación lógica de una actividad que tiene un resultado específico, algunos ejemplos serian cuando se comprueba la contraseña de un usuario o cuando se obtienen datos de los sueldos de empleados en una empresa.
 
 Una arquitectura de N niveles (N-tier) divide una aplicación en capas lógicas y niveles físicos. Las capas separan las responsabilidades y administran las dependencias. Cada capa tiene una responsabilidad específica. Una capa superior puede usar servicios en una capa inferior, pero una capa inferior no puede usar servicios en una capa superior.
