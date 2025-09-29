@@ -1,4 +1,5 @@
 Principios de Programación Orientada a Objetos
+
 •	Abstracción: Este principio consiste en ser simples, que las clases deben simplificarse y solo tener lo que es relevante para lo que se quiere lograr con la clase evitando detalles innecesarios.
 Ejemplo: En C# se puede tener como ejemplo el uso de clases abstractas para respetar este principio como el definir una clase abstracta cuyo único propósito sea mostrar rápidamente si un sistema está activo o inactivo.
 
