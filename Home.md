@@ -9,3 +9,4 @@ Temas documentados actualmente:
 * Scrum
 * API
 * ORM Y EFC
+* Funciones, métodos, clases y objetos
