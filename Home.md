@@ -8,3 +8,4 @@ Temas documentados actualmente:
 * Patrones de diseño
 * Scrum
 * API
+* ORM Y EFC
