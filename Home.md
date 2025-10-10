@@ -3,7 +3,7 @@ Teoria_Progra_JP: Repositorio usado para documentar teoría acerca de la program
 Temas documentados actualmente:
 * Principios SOLID
 * Principios POO
-* Principios KISS y DRY
+* Principios KISS, DRY y YAGNI
 * Arquitectura y tipos
 * Patrones de diseño
 * Scrum
