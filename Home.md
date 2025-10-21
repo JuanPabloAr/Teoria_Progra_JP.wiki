@@ -10,3 +10,4 @@ Temas documentados actualmente:
 * API
 * ORM Y EFC
 * Funciones, métodos, clases y objetos
+* Informacion de algunos terminos en C#
