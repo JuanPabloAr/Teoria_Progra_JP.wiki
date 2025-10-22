@@ -1,8 +1,8 @@
 **Algunos términos muy usados durante la programación en C#**
 
 * Propiedades: Elemento o característica de un objeto que define su estado o comportamiento, permitiendo el acceso y modificación controlada a través de métodos especiales llamados getters y setters (get y set). En C# visual studio pueden que se vean de color blanco.
-* Atributos: .........En C# pueden que se vean de un color tipo verde
-* Parámetros: Suelen estar dentro de los paréntesis en un método o función. Básicamente son variables que se definen dentro de una función para recibir valores externos cuando esta es invocada. En c# visual studio pueden que se vean de color azul celeste.
+* Atributos: Permiten describir y clasificar objetos al igual que permite personalizar su comportamiento. Podrían también definirse los atributos como etiquetas que se les colocan a algo para describir algo. En C# pueden que se vean de un color tipo verde y al pasarles el mouse encima puede que el visual studio muestre que sea un atributo, ejemplo, si un atributo se llama FromBody, al pasarle el cursor encima puede que aparezca un cuadro en el que se muestre el atributo con el nombre FromBodyAttribute.
+* Parámetros: Suelen estar dentro de los paréntesis en un método o función. Básicamente son variables que se definen dentro de una función para recibir valores externos cuando esta es invocada. En C# visual studio pueden que se vean de color azul celeste.
 
 ****
 **Estructura de una función en C#**
