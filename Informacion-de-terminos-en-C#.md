@@ -25,13 +25,13 @@ return valor; // Opcional
 ****
 **Que hace FromBody, FromQuery, FromRoute, FromHeader, ok**
 
-FromBody: Atributo que indica que un parametro o propiedad debe usar el cuerpo de un request
+FromBody: Atributo que indica que un parámetro o propiedad debe usar el cuerpo (body) de un request.
 
-FromQuery:
+FromQuery: Atributo en el que en un método de acción se les da un valor a parámetros o propiedades según el query proporcionado en un request.
 
-FromRoute:
+FromRoute: 
 
-FromHeader:
+FromHeader: Atributo que indica que un parámetro o propiedad debe usar el encabezado (header) de un request.
 
 ok:
 ****
