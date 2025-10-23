@@ -22,6 +22,12 @@ return valor; // Opcional
 ****
 **Diferencias entre IEnumerable, List y IQueryable**
 
+IEnumerable: Es una interfaz que define una manera estándar en la que se pueden iterar una colección de objetos. Es usada para definir una colección que puede ser enumerada.
+
+List: Es una colección que representa una lista de objetos que pueden ser accedidos por index.
+
+IQueryable: Es una interfaz que es usada para consultar datos de alguna fuente de datos. No es una colección de entidades si no que se enfoca en definir como se obtiene la colección.
+
 ****
 **Que hace FromBody, FromQuery, FromRoute, FromHeader, ok**
 
@@ -29,11 +35,11 @@ FromBody: Atributo que indica que un parámetro o propiedad debe usar el cuerpo 
 
 FromQuery: Atributo en el que en un método de acción se les da un valor a parámetros o propiedades según el query proporcionado en un request.
 
-FromRoute: 
+FromRoute: Atributo en el que en un método de acción se les da un valor a parámetros o propiedades según el route data en el URL.
 
 FromHeader: Atributo que indica que un parámetro o propiedad debe usar el encabezado (header) de un request.
 
-ok:
+Ok: Es un metodo utilizado en ASP.NET para devolver repuestas exitosas en las acciones de controladores de API. Tambien representa una respuesta HTTP de estado 200 que indica que la operación fue exitosa.
 ****
 **Partes de un httpRequest**
 
