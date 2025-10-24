@@ -22,11 +22,11 @@ return valor; // Opcional
 ****
 **Diferencias entre IEnumerable, List y IQueryable**
 
-IEnumerable: Es una interfaz que define una manera estándar en la que se pueden iterar una colección de objetos. Es usada para definir una colección que puede ser enumerada.
+IEnumerable: Es una interfaz que define una manera estándar en la que se pueden iterar una colección de objetos. Es usada para definir una colección que puede ser enumerada y para traer datos tambien.
 
-List: Es una colección que representa una lista de objetos que pueden ser accedidos por index.
+List: Es una colección que representa una lista de objetos que pueden ser accedidos por index. Es una derivada de IEnumerable y puede tener mas funciones.
 
-IQueryable: Es una interfaz que es usada para consultar datos de alguna fuente de datos. No es una colección de entidades si no que se enfoca en definir como se obtiene la colección.
+IQueryable: Es una interfaz que es usada para consultar datos de alguna fuente de datos. No es una colección de entidades si no que se enfoca en definir como se obtiene la colección. Es básicamente solo una consulta que define como se van a traer los datos pero la consulta misma no es ejecutad y no trae los datos hasta que sea ejecutada y enumerada (puede ser enumerada con IEnumerable).
 
 ****
 **Que hace FromBody, FromQuery, FromRoute, FromHeader, ok**
@@ -43,7 +43,7 @@ Ok: Es un metodo utilizado en ASP.NET para devolver repuestas exitosas en las ac
 ****
 **Partes de un httpRequest**
 
-Dominio(hostname),puerto,ruta(pathname),query(search),hash(fragment)
+HttP(Esquema),Dominio(hostname),puerto,ruta(pathname),query(search),hash(fragment)
 ****
 **Datos extras**
 
