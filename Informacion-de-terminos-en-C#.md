@@ -47,7 +47,7 @@ HttP(Esquema),Dominio(hostname),puerto,ruta(pathname),query(search),hash(fragmen
 ****
 **Datos extras**
 
-Ejemplo de lo que significa el uso de puntos (.) en C# visual studio.
+Ejemplo de lo que significa el uso de puntos . en C# visual studio.
                 
 var customers = _repository.Customer.GetAllCustomers();  // Aqui lo que se esta haciendo es en la variable customers se guarda lo que obtiene el metodo GetAllCustomers() que esta dentro de la propiedad Customer la cual esta dentro de _repository. Basicamente en esta linea "_repository.Customer.GetAllCustomers();" los puntos indican que lo que esta a la derecha del punto esta adentro de lo que esta en la izquierda del punto, en este caso GetAllCustomers() esta adentro de Customer que esta adentro de _repository.
 ****
