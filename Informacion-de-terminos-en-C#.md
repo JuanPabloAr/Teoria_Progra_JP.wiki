@@ -5,6 +5,11 @@
 * Parámetros: Suelen estar dentro de los paréntesis en un método o función. Básicamente son variables que se definen dentro de una función para recibir valores externos cuando esta es invocada. En C# visual studio pueden que se vean de color azul celeste.
 
 ****
+**Clases abstractas:**
+
+Una clase abstracta es una clase que no puede ser instanciada directamente y se utiliza como una base para otras clases, lo cual permite definir métodos y propiedades que deben ser implementados por las clases derivadas. En otras palabras, las clases abstractas son no instanciables ya que no se pueden crear como un objeto, su propósito es servir como una plantilla para otras clases que heredan de ella. Contienen métodos abstractos, que son declaraciones de métodos sin implementación, obligando a las clases derivadas a proporcionar su propia implementación. Además, pueden contener métodos concretos (métodos con implementación), propiedades y campos
+
+****
 **Estructura de una función en C#**
 
 La estructura de una función en C# puede definirse de esta manera y orden: Modificador de acceso, tipo de dato, nombre de la función y parámetros. Esta es la manera más común en la que se estructura una funcion en C#. **Ejemplo:** 
