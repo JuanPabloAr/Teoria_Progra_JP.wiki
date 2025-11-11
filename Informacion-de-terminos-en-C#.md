@@ -1,11 +1,11 @@
-**Algunos términos muy usados durante la programación en C#**
+## Algunos términos muy usados durante la programación en C#
 
 * Propiedades: Elemento o característica de un objeto que define su estado o comportamiento, permitiendo el acceso y modificación controlada a través de métodos especiales llamados getters y setters (get y set). En C# visual studio pueden que se vean de color blanco.
 * Atributos: Permiten describir y clasificar objetos al igual que permite personalizar su comportamiento. Podrían también definirse los atributos como etiquetas que se les colocan a algo para describir algo. En C# pueden que se vean de un color tipo verde y al pasarles el mouse encima puede que el visual studio muestre que sea un atributo, ejemplo, si un atributo se llama FromBody, al pasarle el cursor encima puede que aparezca un cuadro en el que se muestre el atributo con el nombre FromBodyAttribute.
 * Parámetros: Suelen estar dentro de los paréntesis en un método o función. Básicamente son variables que se definen dentro de una función para recibir valores externos cuando esta es invocada. En C# visual studio pueden que se vean de color azul celeste.
 
 ****
-**Estructura de una función en C#**
+## Estructura de una función en C#
 
 La estructura de una función en C# puede definirse de esta manera y orden: Modificador de acceso, tipo de dato, nombre de la función y parámetros. Esta es la manera más común en la que se estructura una funcion en C#. **Ejemplo:** 
 
@@ -20,7 +20,7 @@ return valor; // Opcional
 }
 
 ****
-**Diferencias entre IEnumerable, List y IQueryable**
+## Diferencias entre IEnumerable, List y IQueryable
 
 IEnumerable: Es una interfaz que define una manera estándar en la que se pueden iterar una colección de objetos. Es usada para definir una colección que puede ser enumerada y para traer datos tambien.
 
@@ -29,7 +29,7 @@ List: Es una colección que representa una lista de objetos que pueden ser acced
 IQueryable: Es una interfaz que es usada para consultar datos de alguna fuente de datos. No es una colección de entidades si no que se enfoca en definir como se obtiene la colección. Es básicamente solo una consulta que define como se van a traer los datos pero la consulta misma no es ejecutad y no trae los datos hasta que sea ejecutada y enumerada (puede ser enumerada con IEnumerable).
 
 ****
-**Que hace FromBody, FromQuery, FromRoute, FromHeader, ok**
+## Que hace FromBody, FromQuery, FromRoute, FromHeader, ok
 
 FromBody: Atributo que indica que un parámetro o propiedad debe usar el cuerpo (body) de un request.
 
@@ -41,11 +41,11 @@ FromHeader: Atributo que indica que un parámetro o propiedad debe usar el encab
 
 Ok: Es un metodo utilizado en ASP.NET para devolver repuestas exitosas en las acciones de controladores de API. Tambien representa una respuesta HTTP de estado 200 que indica que la operación fue exitosa.
 ****
-**Partes de un httpRequest**
+## Partes de un httpRequest
 
 HttP(Esquema),Dominio(hostname),puerto,ruta(pathname),query(search),hash(fragment)
 ****
-**Datos extras**
+## Datos extras
 
 Ejemplo de lo que significa el uso de puntos . en C# visual studio.
                 
