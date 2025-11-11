@@ -66,4 +66,62 @@ En este ejemplo se muestra que existe la clase abstracta Animal, y después hay 
 
 ****
 ## Arreglos C#
+Un arreglo en C# es una colección de elementos del mismo tipo almacenados en posiciones contiguas de memoria. Tienen un tamaño fijo una vez creado, los indices comienzan en 0 y se accede a los elementos mediante su índice.
 
+Ejemplo en C#
+
+    using System;
+
+    class Program
+    {
+      static void Main()
+      {
+        try
+        {
+            // Declaración e inicialización de un arreglo de enteros con tamaño fijo
+            int[] numeros = new int[5];
+
+            Console.WriteLine("Ingrese 5 números enteros:");
+
+            // Llenar el arreglo con validación de entrada
+            for (int i = 0; i < numeros.Length; i++)
+            {
+                Console.Write($"Número {i + 1}: ");
+                string entrada = Console.ReadLine();
+
+                if (!int.TryParse(entrada, out numeros[i]))
+                {
+                    Console.WriteLine("Entrada inválida. Intente de nuevo.");
+                    i--; // Repetir la posición actual
+                }
+            }
+
+            // Mostrar los elementos del arreglo
+            Console.WriteLine("\nElementos ingresados:");
+            for (int i = 0; i < numeros.Length; i++)
+            {
+                Console.WriteLine($"Índice {i} → {numeros[i]}");
+            }
+
+            // Ejemplo: Calcular la suma de los elementos
+            int suma = 0;
+            foreach (int num in numeros)
+            {
+                suma += num;
+            }
+            Console.WriteLine($"\nSuma total: {suma}");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Ocurrió un error: {ex.Message}");
+        }
+      }
+    }
+
+Ejemplo de otras maneras de inicializar un arreglo en C#:   
+
+     // Inicialización directa
+     string[] nombres = { "Juan", "Luis", "Jose" };
+
+     // Inicialización con tamaño y valores
+     double[] precios = new double[3] { 10.5, 20.15, 30.0 };
