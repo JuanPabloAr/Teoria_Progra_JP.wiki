@@ -1,5 +1,4 @@
-Diferencia entre funciones, métodos, clases y objetos:
-****
+## Diferencia entre funciones, métodos, clases y objetos:
 **Función**: Bloque de código independiente que realiza una tarea especifica y no está asociado a una clase.
 
 **Metodo**: Bloque de código dentro de una clase que realiza una tarea especifica. 
