@@ -51,3 +51,9 @@ Ejemplo de lo que significa el uso de puntos . en C# visual studio.
                 
 var customers = _repository.Customer.GetAllCustomers();  // Aqui lo que se esta haciendo es en la variable customers se guarda lo que obtiene el metodo GetAllCustomers() que esta dentro de la propiedad Customer la cual esta dentro de _repository. Basicamente en esta linea "_repository.Customer.GetAllCustomers();" los puntos indican que lo que esta a la derecha del punto esta adentro de lo que esta en la izquierda del punto, en este caso GetAllCustomers() esta adentro de Customer que esta adentro de _repository.
 ****
+
+## Inyección de dependencias
+
+La inyección de dependencias (Dependency Injection en ingles) es un patrón de diseño orientado a objetos en el que se suministran objetos a una clase en lugar de ser la propia clase la que cree dichos objetos. Esos objetos cumplen contratos que necesitan nuestras clases para poder funcionar (de ahí el concepto de dependencia). Nuestras clases no crean los objetos que necesitan, sino que se los suministra otra clase 'contenedora' que inyectará la implementación deseada a nuestro contrato. Básicamente, se trata de un patrón de diseño que se encarga de extraer la responsabilidad de la creación de instancias de un componente para delegarla en otro.
+
+En otras palabras, la inyección de dependencias es una forma de hacer que una clase reciba referencias a los componentes que necesite para funcionar, en lugar de permitir que sea ella misma quien los instancie de forma directa o a través de factorías. La inyección de dependencias es una de las técnicas utilizadas en las que se implementa el principio de inversión de dependencias.
